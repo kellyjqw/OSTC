@@ -1,0 +1,23 @@
+VidOSC_eval/
+.DS_Store
+temp.py
+__pycache__/
+.vscode
+
+# model checkpoints
+checkpoints*/
+*.pt
+*.pth
+*.ckpt
+
+# video data (obtain from the HowToChange release)
+data_samples/clips_cropped/
+
+# environments and notebook state
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# generated outputs
+results/
+rendered_videos/

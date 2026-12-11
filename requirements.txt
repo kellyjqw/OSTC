@@ -1,0 +1,13 @@
+# Python 3.10 (experiments were run with Python 3.10.12)
+torch==2.0.1
+torchvision==0.15.2  # uses torchvision.io.read_video; needs PyAV (av) installed
+av
+transformers
+torchmetrics
+numpy
+pandas
+scikit-learn
+tqdm
+opencv-python  # visualize.py
+matplotlib     # notebooks
+openai         # scripts/get_multiclass_llm_descriptions.py
